@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: mydumper
+Label: mydumper
+Suite: stable
+Codename: buster
+Date: Tue, 15 Jul 2025 19:55:39 UTC
+Architectures: amd64
+Components: main testing
+Description: APT repository for MyDumper
+MD5Sum:
+ 0ce7e1aaf350ffe14c14fd781aee8908 1043 main/binary-amd64/Packages
+ 4e86b79fd8c4629ad077e1c5bb984863 631 main/binary-amd64/Packages.gz
+ cccc2dcf68a834cce535cc33b5c602e9 110 main/binary-amd64/Release
+ 14b50bf3c85bde22345b57cda060a46d 1046 testing/binary-amd64/Packages
+ 56b14e70a53785a4d1415b4ff45de0f0 627 testing/binary-amd64/Packages.gz
+ bfad8cdf68d95d66a902b9029bb73497 113 testing/binary-amd64/Release
+SHA1:
+ 63ddd0800b5e67033ea65322e4bfd9385c63fc37 1043 main/binary-amd64/Packages
+ 769c89f5b4fa7a069f4f54c759caa2475e166857 631 main/binary-amd64/Packages.gz
+ 73e6adee8177c24c99cbed638246963269ef5208 110 main/binary-amd64/Release
+ 59705fe5184dea064475fbf013d71179824addbd 1046 testing/binary-amd64/Packages
+ 8287490820a3516ccb69c04d218602e3b3f17afc 627 testing/binary-amd64/Packages.gz
+ 7b6a1f56d23b9b9c3a7559d9f5a6a42f5f820242 113 testing/binary-amd64/Release
+SHA256:
+ 0d1c79f2afe71930d23775c128abeaf937221bd4903dc5ec9927d8e10e0dc387 1043 main/binary-amd64/Packages
+ 70f1a5e4cfa357d5960c8aad994f9d1e016785dd3736db51d3c2aeaca187f182 631 main/binary-amd64/Packages.gz
+ 47ac8fede1850da7f44fb56f652a9cc126468735ee635595ae2cfbe36873835a 110 main/binary-amd64/Release
+ 1a19fea9e8f095a99df3f1a73bdf950005daa01858c29321addf417259fb8074 1046 testing/binary-amd64/Packages
+ a411773a7ccca397dab832087afb32121d6112448f461a6ae7788984e5ece3b0 627 testing/binary-amd64/Packages.gz
+ 857dcb766a4c489ccb4a96f54d74348a5920e03d6ae4756f78f02b994b897123 113 testing/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEHTV+p9EMkyA3G90CeeoVwOguNLoFAmh2sjsACgkQeeoVwOgu
+NLoWxBAAgaU2gLoctE5nJuWhLKyY0zOgwhEdkrukS6gn6GclchRVWJD/IFP9LZ3D
+ScwaaVEZdL4lKSfxDNAJ7K2iZeeVOplHSKkmVb6WhaWP7xiDVT5wrEcDFqdttutF
+x4GUhyq5Ez/WQQxkzeZ/O9YxR1ky2es6GbmMcC7XrBbgM/k8PqTv3gpV0/zYTbsc
+Sb57xzxvkiBmV6VDILyhbMCIy9sp8YfZGk8EI1l3/IpT+ACI3yg+0eX/Yz+WSTwu
+3t1X0JM0nsmRjBCE2IIHHFX2pIXkqkFxqBPH8tutxzHcLlmp0zPp3tQI4GS1eVf+
+U1OY/o2CSJi1exvIX2z4dTIpY6j/xEad+OYj1YeiGpl0Yu2h2rcGR6XLdujhkxVi
+CtZlMmwXJEqV40FcEqnsPRo7xtsLzGvtexdIaJFDI2EMmySOF3/86WiedQ9M3BWp
+bEHBzWuFCntPZO5WDM9zHAUu2ik1dqG7pwwqjThMehtpNVDII+6WFf+NApaq4vjp
+QO8bV1WV2BOECfmVnSRLEidI3Vh5lqp7TwZQ4jltMR4RjOfB9i69sWZpStzkWlve
+9Cf9LWRI2RkVJ7ZU2hO4VqAvhJYPPbWo1eIJ+yn9QEiqx8jU0hhwErm8h+8TDDnv
+hmjwjj4LAqxDHz0Bise28vbSK2xRlCXbQQmJTRC/B7CjnNEzhm8=
+=SSUh
+-----END PGP SIGNATURE-----

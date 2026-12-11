@@ -1,0 +1,25 @@
+Package: mydumper
+Source: mydumper
+Maintainer: David Ducos <david.ducos@gmail.com>
+Homepage: https://github.com/mydumper/mydumper
+Version: 1.0.8-1~trixie
+Pre-Depends: libatomic1, libglib2.0-0, libpcre2-8-0
+Architecture: arm64
+Priority: optional
+Section: utils
+Filename: pool/testing/m/mydumper/mydumper_1.0.8-1~trixie_arm64.deb
+Size: 535136
+SHA256: 3a185e0d08780fa2ee13e54c9617fb2bd1e2b08ecfed3a6e0ce23bfaa7daff89
+SHA1: 045612e70f4762d98e1b65fd7b2254a2fd9594fc
+MD5sum: 98665ae15a340231254d990d576dbcc3
+Description: mydumper and myloader MySQL backup tools
+ This package provides mydumper and myloader MySQL backup tools.
+ .
+ mydumper is a tool used for backing up MySQL database servers much
+ faster than the mysqldump tool distributed with MySQL.  It also has the
+ capability to retrieve the binary logs from the remote server at the same time
+ as the dump itself.  The advantages of mydumper are: parallelism,
+ easier to manage output, consistency, manageability.
+ .
+ myloader is a tool used for multi-threaded restoration of mydumper backups.
+
