@@ -2,16 +2,16 @@ Package: mydumper
 Source: mydumper
 Maintainer: David Ducos <david.ducos@gmail.com>
 Homepage: https://github.com/mydumper/mydumper
-Version: 1.0.8-1~bookworm
+Version: 1.1.0-1~bookworm
 Pre-Depends: libatomic1, libglib2.0-0, libpcre2-8-0
 Architecture: arm64
 Priority: optional
 Section: utils
-Filename: pool/testing/m/mydumper/mydumper_1.0.8-1~bookworm_arm64.deb
-Size: 494060
-SHA256: 81763c134eae33069496d39807c71c61962b9a27bcbffab863ceab95803ec87f
-SHA1: 90cc9b6a4ece5e1acb3af99e5fb6046ebece2c8a
-MD5sum: 7bb818d049a70435cc849ff48bcf89ec
+Filename: pool/testing/m/mydumper/mydumper_1.1.0-1~bookworm_arm64.deb
+Size: 599092
+SHA256: 8fe653cb5b7c308b50004c8e72f667ca9299ea7ae1ee3af77db97d5ef3acea5f
+SHA1: 1957af3ee4e391aa6177dd492b7215c698d70ee8
+MD5sum: 3bb7a1817695fd1e650c3e073124a566
 Description: mydumper and myloader MySQL backup tools
  This package provides mydumper and myloader MySQL backup tools.
  .

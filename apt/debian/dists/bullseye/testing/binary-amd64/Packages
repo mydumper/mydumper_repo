@@ -2,16 +2,16 @@ Package: mydumper
 Source: mydumper
 Maintainer: David Ducos <david.ducos@gmail.com>
 Homepage: https://github.com/mydumper/mydumper
-Version: 1.0.8-1~bullseye
+Version: 1.1.0-1~bullseye
 Pre-Depends: libatomic1, libglib2.0-0, libpcre2-8-0
 Architecture: amd64
 Priority: optional
 Section: utils
-Filename: pool/testing/m/mydumper/mydumper_1.0.8-1~bullseye_amd64.deb
-Size: 1109212
-SHA256: 3dafedbf4785c9cd3ee628aa047d481702aa1e841b828935bb445ab5a0d902cc
-SHA1: 89a076d138f2744ae27d2505ad174b01ea2c7122
-MD5sum: 8662a2992b31d90847abce8dc8a55a06
+Filename: pool/testing/m/mydumper/mydumper_1.1.0-1~bullseye_amd64.deb
+Size: 1207312
+SHA256: ef0ef7d30ec3bd658fa198a0e552da4d3c45bb6574a4f45843c572e4af1f1a0e
+SHA1: 554c8a350c095df2bad1ff731cecc2321045e164
+MD5sum: cefa7e3308bb0e2bece798fad85f2971
 Description: mydumper and myloader MySQL backup tools
  This package provides mydumper and myloader MySQL backup tools.
  .

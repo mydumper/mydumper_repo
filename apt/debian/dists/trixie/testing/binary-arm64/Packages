@@ -2,16 +2,16 @@ Package: mydumper
 Source: mydumper
 Maintainer: David Ducos <david.ducos@gmail.com>
 Homepage: https://github.com/mydumper/mydumper
-Version: 1.0.8-1~trixie
+Version: 1.1.0-1~trixie
 Pre-Depends: libatomic1, libglib2.0-0, libpcre2-8-0
 Architecture: arm64
 Priority: optional
 Section: utils
-Filename: pool/testing/m/mydumper/mydumper_1.0.8-1~trixie_arm64.deb
-Size: 535136
-SHA256: 3a185e0d08780fa2ee13e54c9617fb2bd1e2b08ecfed3a6e0ce23bfaa7daff89
-SHA1: 045612e70f4762d98e1b65fd7b2254a2fd9594fc
-MD5sum: 98665ae15a340231254d990d576dbcc3
+Filename: pool/testing/m/mydumper/mydumper_1.1.0-1~trixie_arm64.deb
+Size: 639328
+SHA256: f8e2559309c039d00a7da8d26271e61fa3f81319a04c2dee368cb0f4894c3866
+SHA1: 84b3450ead9e08b5ba3a9d4abda2a1b32d97b35e
+MD5sum: c35b42524a5bf17d38ab1b6ba1774918
 Description: mydumper and myloader MySQL backup tools
  This package provides mydumper and myloader MySQL backup tools.
  .
